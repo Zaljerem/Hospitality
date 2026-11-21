@@ -1,6 +1,7 @@
 using HarmonyLib;
 using Hospitality.Utilities;
 using RimWorld;
+using System.Reflection;
 using UnityEngine;
 using Verse;
 
@@ -16,7 +17,7 @@ public class Mod_Hospitality : Mod
     {
         settings = GetSettings<ModSettings_Hospitality>();
         Harmony harmony = new(Content.PackageIdPlayerFacing);
-        harmony.PatchAll();
+        harmony.PatchAll(Assembly.GetExecutingAssembly());
         PostLoad();
     }
 

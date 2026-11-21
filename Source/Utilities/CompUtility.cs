@@ -1,4 +1,4 @@
-using System.Collections.Generic;
+using System.Runtime.CompilerServices;
 using JetBrains.Annotations;
 using Verse;
 
@@ -6,7 +6,9 @@ namespace Hospitality.Utilities;
 
 internal static class CompUtility
 {
-    private static readonly Dictionary<Pawn, CompGuest> guestComps = new();
+    // Reloaded pawns can compare equal to old instances. Use reference identity
+    // and let discarded pawns be collected even if they never despawned.
+    private static readonly ConditionalWeakTable<Pawn, CompGuest> guestComps = new();
 
     [CanBeNull]
     public static CompGuest CompGuest(this Pawn pawn)

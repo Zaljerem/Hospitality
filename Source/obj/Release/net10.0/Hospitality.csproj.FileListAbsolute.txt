@@ -8,3 +8,4 @@ C:\Codex\Hospitality\mod\obj\Release\net10.0\Hospitality.dll
 C:\Codex\Hospitality\mod\obj\Release\net10.0\refint\Hospitality.dll
 C:\Codex\Hospitality\mod\obj\Release\net10.0\Hospitality.pdb
 C:\Codex\Hospitality\mod\obj\Release\net10.0\ref\Hospitality.dll
+C:\Codex\Hospitality\mod\obj\Release\net10.0\Hospital.7430EF1A.Up2Date

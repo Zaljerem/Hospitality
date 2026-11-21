@@ -69,3 +69,7 @@
 - Fixed reloaded guests sometimes using stale guest data from the previous game, which could cause faction-relation errors during bed checks, thanks ZadesSC!
 - Restored downed pawns remembering their dropped weapons so they can retrieve them after recovering. Thanks to mrbeverage!
 
+1.2.0 - 11/20/2026
+
+- Fix to Harmony patching
+

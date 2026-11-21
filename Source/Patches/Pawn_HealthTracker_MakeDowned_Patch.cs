@@ -16,7 +16,8 @@ internal static class Pawn_HealthTracker_MakeDowned_Patch
     {
         if (ShouldDrop(pawn))
         {
-            // Run original code
+            // PR #15 (mrbeverage): preserve vanilla's dropped-weapon memory so a
+            // recovered pawn can fetch its weapon; the friendly-pawn gate stays above.
             pawn.DropAndForbidEverything(keepInventoryAndEquipmentIfInBed, rememberPrimary);
         }
 
@@ -34,7 +35,7 @@ internal static class Pawn_HealthTracker_MakeDowned_Patch
     {
         if (ShouldDrop(equipment.pawn))
         {
-            // Run original code
+            // Forward the same weapon-memory flag for equipment-only drops too.
             equipment.DropAllEquipment(pos, forbid, rememberPrimary);
         }
 
